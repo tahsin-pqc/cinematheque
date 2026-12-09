@@ -245,7 +245,7 @@ window.CATALOGUE = {"videos":[{"id":"charlie_chaplin_film_fest","t":"Charlie Cha
       .slice(0, 12);
     app.innerHTML = '<div class="wrap"><article class="vpage">' +
       '<a class="back" href="#/">→ رجوع للأفلام</a>' +
-      '<div class="player" id="pl"><video id="vplayer" controls playsinline preload="none" poster="' + esc(v.thumb) + '">' +
+      '<div class="player" id="pl"><video id="vplayer" controls playsinline preload="metadata" poster="' + esc(v.thumb) + '">' +
         '<source src="' + esc(v.mp4) + '" type="video/mp4">المتصفح بتاعك مش بيدعم تشغيل الفيديو.</video>' +
         '<div class="player-msg"><div>مش قادر أشغّل الفيلم من هنا.<br>جرّب من <a href="' + esc(v.page) + '" target="_blank" rel="noopener">صفحة الفيلم على أرشيف الإنترنت</a>.</div></div></div>' +
       '<h1 class="vtitle">' + esc(v.t) + '</h1>' +
